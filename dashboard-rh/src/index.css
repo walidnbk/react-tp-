@@ -1,0 +1,14 @@
+/* Pour aligner le logo et le texte */
+.navbar {
+  display: flex;
+  align-items: center; /* Centre verticalement */
+  gap: 15px; /* Espace entre le logo et le texte */
+  padding: 20px;
+  background-color: #f0f2f5;
+}
+
+/* Pour contrôler la taille de l'image */
+.logo-img {
+  height: 50px; /* Ajustez selon votre image */
+  width: auto;
+}
